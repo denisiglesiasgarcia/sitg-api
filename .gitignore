@@ -13,3 +13,5 @@ wheels/
 .vscode/
 .idea/
 .claude
+.ruff_cache
+.pytest_cache
